@@ -87,7 +87,7 @@ function App() {
       <Atmosphere destinations={cells}/>
       <Intro cells={cells}>
         <header className="masthead">
-          <h1><a href="#top">EASTEDEN.COM</a></h1>
+          <h1><a href="#top">EASTEDEN.ART</a></h1>
           <nav aria-label="Portfolio">
             {shortcuts.map(([label,name])=>
               <a key={name} href={categoryLink(name)} onClick={()=>choose(name)}>{label}</a>
