@@ -76,7 +76,7 @@ function SeriesIndex({category,list,position,back}) {
   }
   return <div className="series-index" data-catalog={initial.demo?undefined:category}>
     <header className="wave-head">
-      <h1>EASTEDEN.COM &nbsp; / &nbsp; {category}</h1>
+      <h1>EASTEDEN.ART &nbsp; / &nbsp; {category}</h1>
       <nav>
         <button onClick={back}>Back</button>
         <a href="#categories">Index</a>
@@ -251,7 +251,7 @@ export default function Explorer({category,list,series,photo}) {
     else location.replace(parent);
   }
   useEffect(()=>{
-    document.title=[series?.name,category,'EASTEDEN.COM'].filter(Boolean).join(' — ');
+    document.title=[series?.name,category,'EASTEDEN.ART'].filter(Boolean).join(' — ');
     function exit(e){if(e.key==='Escape' && !e.repeat) back()}
     window.addEventListener('keydown',exit);
     return ()=>window.removeEventListener('keydown',exit);
